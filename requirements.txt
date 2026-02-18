@@ -1,0 +1,16 @@
+# Kalshi MCP Server — Python dependencies
+#
+# Install: pip install -r requirements.txt
+# Python:  3.10+
+
+# MCP SDK (Model Context Protocol)
+mcp>=1.0.0
+
+# HTTP client (async-capable, modern)
+httpx>=0.27.0
+
+# RSA-PSS signing for Kalshi API auth
+cryptography>=42.0.0
+
+# Environment variable loading from .env files (optional but recommended)
+python-dotenv>=1.0.0
